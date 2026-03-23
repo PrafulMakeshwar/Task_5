@@ -31,7 +31,7 @@ main{
     position: relative;
     border: 6px solid #fff;
     overflow: hidden;
-    border-radius: 30px;
+    border-radius: 50px;
 }
 
 .card img{
@@ -124,6 +124,7 @@ button i{
     bottom: -40%;
     border: none;
     border-radius: 5px;
+    
 }
 
 .box1 h1{
@@ -146,6 +147,7 @@ button i{
     display: flex;
     flex-direction: row;
     margin-top: 10px;
+    
 }
 
 #views1 h2{
